@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARYA DEWA PUTRA ALMADA | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#e2e2e2",
+                    "on-secondary-fixed-variant": "#454747",
+                    "tertiary-container": "#1b1b1b",
+                    "on-error-container": "#93000a",
+                    "secondary": "#5d5f5f",
+                    "surface": "#fbf8ff",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "tertiary-fixed": "#e2e2e2",
+                    "outline": "#7e7576",
+                    "surface-container-highest": "#e3e1ec",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#848484",
+                    "on-primary-fixed": "#1b1b1b",
+                    "outline-variant": "#cfc4c5",
+                    "primary-container": "#1b1b1b",
+                    "surface-variant": "#e3e1ec",
+                    "surface-bright": "#fbf8ff",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-tertiary-container": "#848484",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#616363",
+                    "inverse-surface": "#2f3038",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "inverse-primary": "#c6c6c6",
+                    "surface-container-high": "#e8e7f1",
+                    "on-primary-fixed-variant": "#474747",
+                    "secondary-container": "#dfe0e0",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#4c4546",
+                    "primary": "#000000",
+                    "on-surface": "#1a1b22",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "tertiary": "#000000",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#e2e2e2",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f4f2fd",
+                    "surface-tint": "#5e5e5e",
+                    "inverse-on-surface": "#f1effa",
+                    "surface-container": "#eeedf7",
+                    "surface-dim": "#dad9e3",
+                    "on-background": "#1a1b22",
+                    "background": "#fbf8ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max-width": "1200px",
+                    "margin": "32px",
+                    "section-padding": "120px",
+                    "gutter": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["1.5rem", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-xl": ["4rem", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "body-md": ["1rem", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-lg": ["1.125rem", {"lineHeight": "1.7", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg": ["2.5rem", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["0.75rem", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .btn-hover-invert:hover {
+            background-color: white !important;
+            color: black !important;
+            transition: none !important;
+        }
+        .btn-secondary-hover-invert:hover {
+            background-color: black !important;
+            color: white !important;
+            transition: none !important;
+        }
+    </style>
+</head>
+<body class="bg-white text-black font-body-md selection:bg-black selection:text-white">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-black">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<a class="text-lg font-black tracking-tighter text-black" href="#">ARYA DEWA PUTRA ALMADA</a>
+<div class="hidden md:flex items-center gap-2">
+<a class="text-black px-4 py-2 font-['Inter'] uppercase tracking-widest text-sm font-semibold hover:bg-black hover:text-white transition-none" href="index.html">Home</a>
+<a class="text-black px-4 py-2 font-['Inter'] uppercase tracking-widest text-sm font-semibold hover:bg-black hover:text-white transition-none" href="about.html">About</a>
+<a class="bg-black text-white px-4 py-2 font-['Inter'] uppercase tracking-widest text-sm font-semibold" href="#">Portfolio</a>
+<a class="text-black px-4 py-2 font-['Inter'] uppercase tracking-widest text-sm font-semibold hover:bg-black hover:text-white transition-none" href="contact.html">Contact</a>
+<button class="ml-4 px-6 py-2 bg-black text-white font-['Inter'] uppercase tracking-widest text-sm font-semibold border border-black btn-hover-invert">
+                    Resume
+                </button>
+</div>
+<button class="md:hidden text-black">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="pt-48 pb-24 px-8 max-w-7xl mx-auto border-b border-black">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+<div class="md:col-span-8">
+<h1 class="font-headline-xl text-headline-xl mb-8">
+                    ARCHITECTING <br/>
+                    DIGITAL RIGOUR.
+                </h1>
+<p class="font-body-lg text-body-lg max-w-xl text-on-surface-variant">
+                    Computer Science Student &amp; Technical Researcher focusing on high-performance systems and minimalist interface logic. Currently exploring the intersection of academic theory and professional implementation.
+                </p>
+</div>
+<div class="md:col-span-4 flex md:justify-end">
+<div class="text-right">
+<p class="font-label-caps text-label-caps mb-2">LOCATION</p>
+<p class="font-headline-md text-headline-md">JAKARTA, ID</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Projects Grid Section -->
+<main class="py-24 px-8 max-w-7xl mx-auto">
+<div class="flex justify-between items-baseline mb-16">
+<h2 class="font-headline-lg text-headline-lg">SELECTED ACADEMIC WORKS</h2>
+<span class="font-label-caps text-label-caps border-b border-black pb-1">01 / 03</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+<!-- Project Card 01 -->
+<div class="md:col-span-12 group">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-0 border border-black">
+<div class="relative aspect-video overflow-hidden border-b md:border-b-0 md:border-r border-black">
+<img class="w-full h-full object-cover grayscale brightness-90 group-hover:scale-105 transition-transform duration-500" data-alt="Monochromatic high-angle shot of clean architectural lines and concrete textures with harsh sunlight and deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvfc_GA__TOnC-4GM3NiGHr6BFb8j4MXAuKxXfiHLldgrDsOml8CB3v24kqgz7MtFklunJkf-BarCvCUXseyJ2WVb7gVX_xwCNx23yVKw3pWPSMwi5JZYZpCvrBiOQT5gMi9IZB-ooO3YPSDtxCT9h6pHU-_d1CfLl5acSU1lSSlpbENEfez75rQE-l8CCZX2icQuGkOkXZfUNg3ncwU3uogtwY-z1Coq3d1-NyTwlvleXYbzAWJ6yvZwrL6Zn63W_TqiMW0RXbrHY"/>
+</div>
+<div class="p-8 md:p-12 flex flex-col justify-between">
+<div>
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 border border-black font-label-caps text-[10px]">RESEARCH</span>
+<span class="px-3 py-1 border border-black font-label-caps text-[10px]">C++</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg mb-4">NEURAL MAPPING ENGINE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                                A school thesis project developing a high-concurrency spatial mapping engine using C++ and CUDA. Achieving a 40% reduction in processing latency through optimized memory allocation and thread synchronization.
+                            </p>
+</div>
+<div class="flex justify-start">
+<button class="px-8 py-3 bg-black text-white font-label-caps text-sm border border-black btn-hover-invert uppercase flex items-center gap-2">
+                                View Case Study
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Project Card 02 (Bento Style) -->
+<div class="md:col-span-7">
+<div class="border border-black p-8 h-full flex flex-col">
+<div class="mb-12">
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 border border-black font-label-caps text-[10px]">UI/UX</span>
+<span class="px-3 py-1 border border-black font-label-caps text-[10px]">SYSTEMS</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4 uppercase">Minimalist OS Shell</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Designing a Linux-based interface that prioritizes text hierarchy and semantic structure. A project focused on cognitive load reduction in professional development environments.
+                        </p>
+</div>
+<div class="mt-auto pt-8 border-t border-black/10">
+<a class="inline-flex items-center gap-2 font-label-caps text-sm font-bold uppercase hover:underline" href="#">
+                            Explore Repository
+                            <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 03 -->
+<div class="md:col-span-5">
+<div class="border border-black h-full flex flex-col">
+<div class="h-64 border-b border-black bg-neutral-100 overflow-hidden">
+<img class="w-full h-full object-cover grayscale contrast-125" data-alt="Minimalist abstract render of geometric glass shapes layered over a clean white background with subtle grey gradients" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADxr4AZfBfRJz_UzA2CQsG4bZ3XKHBrFvIF2W5gu_lv7C8bkjJx6qJs6_jpauRpuyhr4BUp0FurnijnUT8fd-6Lll-bmwbJ0vEJkT3kj7Xhicx7oQlk6d8tAANxFxxlKHoAFqLQ4dIHTcd8tqUwmlGNHVyC9yQvOC6P0Xs1bAyj4Mwe3Ihh-x9HWIhwu2Q4tOrclusxd2fJWa0j6z3z45mzX0Z-B3G1ZO8we_9aQRZfbLjP6riEOI66q3zKXceAxMXNk69c1ltFbtJ"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 border border-black font-label-caps text-[10px]">DATABASE</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2 uppercase">Ledger Protocol</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            A secure, immutable record-keeping system for academic credentials built on decentralized principles.
+                        </p>
+<button class="w-full py-3 bg-white text-black border border-black font-label-caps text-xs btn-secondary-hover-invert uppercase">
+                            View Documentation
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="border-t border-black mt-24">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center w-full px-8 py-12 max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<p class="text-sm font-bold text-black mb-2">ARYA DEWA PUTRA ALMADA</p>
+<p class="font-['Inter'] text-xs uppercase tracking-tight text-black/60">
+                    © 2024 Arya Dewa Putra Almada. Built for academic rigour.
+                </p>
+</div>
+<div class="flex flex-wrap gap-8">
+<div class="flex flex-col gap-2">
+<p class="font-label-caps text-[10px] text-black/40">NETWORKS</p>
+<a class="font-['Inter'] text-xs uppercase tracking-tight text-black/60 hover:text-black transition-none" href="#">GitHub</a>
+<a class="font-['Inter'] text-xs uppercase tracking-tight text-black/60 hover:text-black transition-none" href="#">LinkedIn</a>
+</div>
+<div class="flex flex-col gap-2">
+<p class="font-label-caps text-[10px] text-black/40">RESOURCES</p>
+<a class="font-['Inter'] text-xs uppercase tracking-tight text-black/60 hover:text-black transition-none" href="#">Archive</a>
+<a class="font-['Inter'] text-xs uppercase tracking-tight text-black/60 hover:text-black transition-none" href="#">Privacy</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- FAB Suppression: Context Check - Not rendering on Portfolio detail focus -->
+</body></html>
